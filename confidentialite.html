@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Règles de confidentialité – Comptabilité</title>
   <style>
-    body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6; color: #1f2937; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 44rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6; color: #1f2937; }
     h1 { font-size: 1.6rem; }
     h2 { font-size: 1.15rem; margin-top: 2rem; }
     a { color: #2563eb; }
@@ -13,47 +13,131 @@
   </style>
 </head>
 <body>
-  <h1>Règles de confidentialité</h1>
+  <h1>Règles de confidentialité de l'application Comptabilité</h1>
   <p>Dernière mise à jour : 2026.</p>
-
-  <h2>Qui utilise l'application</h2>
   <p>
-    Comptabilité est une application personnelle, utilisée uniquement par son auteur. Elle n'a pas d'autres
-    utilisateurs et n'est pas commercialisée.
+    Ces règles expliquent quelles données l'application Comptabilité traite, pourquoi, où elles sont conservées, combien
+    de temps, comment elles sont protégées et comment exercer vos droits. Elles concernent en particulier les données
+    obtenues par les API Google (Gmail).
   </p>
 
-  <h2>Données Google utilisées</h2>
+  <h2>1. Qui est responsable de l'application</h2>
   <p>
-    L'application demande une seule autorisation Google : <code>https://www.googleapis.com/auth/gmail.send</code>, qui
-    permet d'<strong>envoyer</strong> des e-mails depuis le compte Gmail de l'utilisateur. Elle s'en sert uniquement pour
-    envoyer, à sa demande explicite, un justificatif (facture, ticket) à une adresse qu'il a lui-même paramétrée.
+    Comptabilité est une application personnelle de suivi de comptes (transactions, soldes, calendrier de travail) et de
+    rangement de justificatifs (factures, tickets de frais). Elle est développée et utilisée par une seule personne, son
+    auteur, qui est aussi le responsable du traitement des données. Elle n'est ni vendue ni proposée au public, et elle
+    fonctionne sur un serveur personnel appartenant à son utilisateur.
   </p>
+
+  <h2>2. Données que l'application traite</h2>
   <ul>
-    <li>L'application ne lit pas, ne liste pas et ne supprime pas les messages de la boîte Gmail.</li>
-    <li>Elle n'accède ni aux contacts, ni à l'agenda, ni à aucune autre donnée du compte Google.</li>
     <li>
-      L'autorisation donnée par Google (le jeton d'accès) est conservée chiffrée sur le serveur personnel de
-      l'utilisateur. Elle n'est transmise à personne.
+      <strong>Données du compte de l'application</strong> : adresse e-mail et nom de l'utilisateur, mot de passe stocké
+      uniquement sous forme d'empreinte (jamais en clair), et clés d'accès Face ID / Touch ID (seule leur partie publique
+      est conservée).
+    </li>
+    <li>
+      <strong>Données saisies par l'utilisateur</strong> : comptes, transactions, catégories, clients, calendrier de
+      travail, documents et justificatifs qu'il importe, et adresses e-mail des destinataires qu'il paramètre (par exemple
+      son comptable).
+    </li>
+    <li>
+      <strong>Données liées à Google</strong> : l'adresse Gmail du compte connecté, le nom d'expéditeur choisi, et le
+      jeton d'autorisation délivré par Google pour envoyer des e-mails.
+    </li>
+    <li>
+      <strong>Historique des envois</strong> : pour chaque document envoyé, la date, l'objet et les adresses des
+      destinataires, afin que l'utilisateur sache ce qui a déjà été envoyé.
     </li>
   </ul>
 
-  <h2>Partage et vente des données</h2>
+  <h2>3. Utilisation des données Google</h2>
   <p>
-    Aucune donnée n'est vendue, louée ni partagée avec des tiers. Aucune donnée n'est utilisée à des fins publicitaires
-    ni pour entraîner des modèles d'intelligence artificielle. L'usage des données obtenues via les API Google respecte
-    la politique des données utilisateur des services d'API Google, y compris les exigences d'usage limité.
+    L'application demande une seule autorisation Google : <code>https://www.googleapis.com/auth/gmail.send</code>. Elle
+    permet uniquement d'<strong>envoyer</strong> des e-mails depuis le compte Gmail de l'utilisateur.
+  </p>
+  <ul>
+    <li>
+      Elle sert à une seule chose : envoyer, quand l'utilisateur le demande explicitement (bouton « Envoyer par e-mail »),
+      un justificatif en pièce jointe à l'adresse qu'il a lui-même paramétrée.
+    </li>
+    <li>
+      L'application ne lit pas, ne liste pas, ne modifie pas et ne supprime pas les messages de la boîte Gmail. Elle
+      n'accède ni aux contacts, ni à l'agenda, ni au Drive, ni à aucune autre donnée du compte Google.
+    </li>
+    <li>
+      Aucun e-mail n'est envoyé automatiquement ou sans action de l'utilisateur.
+    </li>
+  </ul>
+  <p>
+    L'utilisation et le transfert vers toute autre application des informations reçues des API Google respectent la
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">politique relative aux données utilisateur
+    des services d'API Google</a>, y compris les exigences d'usage limité (« Limited Use »). En particulier, ces données
+    ne sont utilisées que pour la fonction d'envoi décrite ci-dessus, ne sont jamais transférées à des tiers, ne sont
+    jamais utilisées à des fins publicitaires, et ne sont jamais lues par une personne ni utilisées pour entraîner des
+    modèles d'intelligence artificielle.
   </p>
 
-  <h2>Conservation et suppression</h2>
+  <h2>4. Partage des données</h2>
   <p>
-    Les données restent sur le serveur personnel de l'utilisateur. Il peut retirer l'autorisation à tout moment, depuis
-    l'application (« Déconnecter Google ») ou depuis son compte Google
-    (<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>) ; le jeton enregistré
-    devient alors inutilisable.
+    Aucune donnée n'est vendue, louée ni partagée avec des tiers. Les seules transmissions sont celles nécessaires au
+    fonctionnement demandé par l'utilisateur : l'e-mail et sa pièce jointe sont transmis à Gmail pour être envoyés au
+    destinataire choisi.
   </p>
 
-  <h2>Contact</h2>
-  <p>Pour toute question : <a href="mailto:VOTRE_ADRESSE_EMAIL">VOTRE_ADRESSE_EMAIL</a>.</p>
+  <h2>5. Où et combien de temps les données sont conservées</h2>
+  <ul>
+    <li>
+      Toutes les données sont stockées sur le serveur personnel de l'utilisateur, accessible uniquement par son réseau
+      privé chiffré. Il n'y a ni hébergement chez un tiers ni copie dans un service en ligne.
+    </li>
+    <li>
+      Les données restent conservées tant que l'utilisateur les garde dans l'application ; il peut les supprimer à tout
+      moment (transactions, documents, comptes).
+    </li>
+    <li>
+      Le jeton Google est conservé tant que le compte Google reste connecté. Il est effacé dès que l'utilisateur choisit
+      « Déconnecter Google » dans l'application.
+    </li>
+  </ul>
+
+  <h2>6. Sécurité</h2>
+  <ul>
+    <li>Les échanges avec le serveur passent par une connexion chiffrée (HTTPS).</li>
+    <li>
+      Le jeton Google est chiffré dans la base de données, avec une clé qui n'est stockée ni dans la base ni dans ses
+      sauvegardes.
+    </li>
+    <li>Les mots de passe ne sont jamais conservés en clair.</li>
+    <li>Chaque utilisateur n'accède qu'à ses propres données.</li>
+  </ul>
+
+  <h2>7. Vos droits et le retrait de l'autorisation</h2>
+  <p>
+    Conformément au Règlement général sur la protection des données (RGPD), vous pouvez accéder à vos données, les
+    corriger, les supprimer ou en demander la portabilité, en écrivant à l'adresse ci-dessous. Vous pouvez retirer à tout
+    moment l'autorisation donnée à l'application :
+  </p>
+  <ul>
+    <li>dans l'application, avec « Déconnecter Google » ;</li>
+    <li>
+      ou dans votre compte Google, sur
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+    </li>
+  </ul>
+  <p>Le jeton enregistré devient alors inutilisable.</p>
+
+  <h2>8. Enfants</h2>
+  <p>L'application n'est pas destinée aux enfants et ne collecte aucune donnée les concernant.</p>
+
+  <h2>9. Modifications</h2>
+  <p>
+    Ces règles peuvent être mises à jour si l'application évolue. La date de dernière mise à jour figure en haut de cette
+    page.
+  </p>
+
+  <h2>10. Contact</h2>
+  <p>Pour toute question sur ces règles ou sur vos données : <a href="mailto:VOTRE_ADRESSE_EMAIL">VOTRE_ADRESSE_EMAIL</a>.</p>
 
   <footer>
     <a href="index.html">Accueil</a> · <a href="conditions.html">Conditions d'utilisation</a>
